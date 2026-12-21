@@ -42,6 +42,7 @@
   <name xml:lang="sv">Francis</name>
   <name xml:lang="tr">Francis</name>
   <name xml:lang="uk">Francis</name>
+  <name xml:lang="uz">Francis</name>
   <name xml:lang="zh-CN">Francis 番茄计时器</name>
   <name xml:lang="zh-TW">Francis</name>
   <summary>Track your time</summary>
@@ -81,6 +82,7 @@
   <summary xml:lang="tr">Zamanınızı izleyin</summary>
   <summary xml:lang="ug">ۋاقتىڭىزنى ئىزلايدۇ</summary>
   <summary xml:lang="uk">Керуйте вашим часом</summary>
+  <summary xml:lang="uz">Vaqtingizni kuzatib boring</summary>
   <summary xml:lang="zh-CN">使用番茄工作法掌握作息时间</summary>
   <summary xml:lang="zh-TW">追蹤、掌控時間</summary>
   <metadata_license>CC0-1.0</metadata_license>
@@ -122,6 +124,7 @@
   <developer_name xml:lang="tr">KDE Topluluğu, Felipe Kinoshita</developer_name>
   <developer_name xml:lang="ug">KDE جامائىتى، Felipe Kinoshita</developer_name>
   <developer_name xml:lang="uk">Спільнота KDE, Felipe Kinoshita</developer_name>
+  <developer_name xml:lang="uz">KDE hamjamiyati, Felipe Kinoshita</developer_name>
   <developer_name xml:lang="zh-CN">KDE 社区，Felipe Kinoshita</developer_name>
   <developer_name xml:lang="zh-TW">KDE 社群、Felipe Kinoshita</developer_name>
   <description>
@@ -160,6 +163,7 @@
     <p xml:lang="sv">Francis använder den välkända pomodoro-tekniken för att hjälpa dig bli mer produktiv.</p>
     <p xml:lang="tr">Francis, yaygın olarak bilinen pomodoro tekniğini kullanarak daha üretken olmanıza yardımcı olur.</p>
     <p xml:lang="uk">У Francis використано добре відому методику pomodoro, яка допоможе вам у підвищенні продуктивності.</p>
+    <p xml:lang="uz">Francis samaradorligingizni oşirişga yordam beriş uçun maşhur pomodoro texnikasidan foydalanadi.</p>
     <p xml:lang="zh-CN">Francis 计时器使用广为人知的番茄工作法来帮助您提高工作效率。</p>
     <p xml:lang="zh-TW">Francis 使用廣為人知的「番茄鐘工作法」，使您工作更有效率。</p>
   </description>
@@ -200,6 +204,7 @@
       <caption xml:lang="sv">Huvudvy som visar när tidtagningen räknar ner</caption>
       <caption xml:lang="tr">Sayacın çalıştığı ana görünüm</caption>
       <caption xml:lang="uk">Основна панель перегляду з таймером, що веде зворотний відлік</caption>
+      <caption xml:lang="uz">Taymerning kamayib borişini körsatadigan asosiy köriniş</caption>
       <caption xml:lang="zh-CN">主视图正在显示计时器的倒计时</caption>
       <caption xml:lang="zh-TW">主檢視，顯示正在倒數的計時器</caption>
     </screenshot>
@@ -274,6 +279,7 @@
         <p xml:lang="sv">Rätta ett problem i appstream-filen.</p>
         <p xml:lang="tr">Appstream dosyasındaki bir hata düzeltildi.</p>
         <p xml:lang="uk">Виправлено ваду у файлі appstream.</p>
+        <p xml:lang="uz">Appstream faylidagi muammo tuzatildi.</p>
         <p xml:lang="zh-CN">修复 appstream 文件中的一个问题。</p>
         <p xml:lang="zh-TW">修正 appstream 檔案中的一個問題。</p>
       </description>
@@ -309,6 +315,7 @@
         <p xml:lang="sv">Originalutgåva av Francis.</p>
         <p xml:lang="tr">Francis uygulamasının ilk yayımı.</p>
         <p xml:lang="uk">Початковий випуск Francis.</p>
+        <p xml:lang="uz">Francisʼning dastlabki relizi.</p>
         <p xml:lang="zh-CN">Francis 的首个正式版本。</p>
         <p xml:lang="zh-TW">Francis 的初始版本。</p>
       </description>
