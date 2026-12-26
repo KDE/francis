@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the francis package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: francis\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-04-17 00:47+0000\n"
-"PO-Revision-Date: 2024-10-29 11:45+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -104,7 +105,7 @@ msgstr "Iziet"
 #, kde-format
 msgctxt "@menu"
 msgid "Help"
-msgstr "Palidzība"
+msgstr "Palīdzība"
 
 #: ui/GlobalMenu.qml:44
 #, kde-format
@@ -166,7 +167,7 @@ msgstr "1. aplis"
 #: ui/Main.qml:216
 #, kde-format
 msgid "Taking a Break"
-msgstr "Paņem pārtraukumu"
+msgstr "Pārtraukums"
 
 #: ui/Main.qml:250
 #, kde-format
